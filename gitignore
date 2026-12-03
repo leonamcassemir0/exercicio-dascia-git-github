@@ -1,0 +1,23 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Configuração local do Claude Code
+.claude/settings.local.json
